@@ -11,11 +11,9 @@ Ask the user which product this is for ("payroll", "hr", "talent", or "ebenefits
 
 # 2. Fetch Context
 
-1. Pull the Jira Epic/Story, if a Jira Key or URL is provided (e.g. `SEN2-688`).
-2. Fetch any relevant Confluence pages based on the request.
-3. Scout relevant GitHub repos to understand current implementations, contraints, and related documentation.
-   - Use the `knowledge/system-map.yaml` to identify relevant repos based on the feature area (e.g. Payroll, HR, etc).
-   - There is no GitHub MCP, instead you will need to ask the user the local location of the relevant repository so that you can read, grep, etc. to gather the required context.
+1. Pull the Jira Epic/Story using the Atlassian MCP, if a Jira Key or URL is provided (e.g. `SEN2-688`).
+2. Fetch any relevant Confluence pages using the Atlassian MCP based on the request.
+3. Scout relevant GitHub repositories in the `repositories/` folder to understand current implementations, contraints, and related documentation.
    - Allow the user to skip this step if they desire, but always recommend it as it is likely to yield important context that may not be documented elsewhere.
 
 If the user provides URLs, automatically use MCP tools to fetch context:

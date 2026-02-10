@@ -9,11 +9,9 @@
 ## Workflow Commands 
 1. `/product-spec`: Trigger the **Product Spec Skill** to interview the PO and draft requirements.
 2. `/product-review`: Trigger the **Review Skill** to coordinate persona-based critiques.
-3. `/product-finalise`: Trigger the **Finalise Skill** to generate Jira stories.
 
 ## Context Protocol
 - Use **Atlassian MCP** for retrieving data from Jira and Confluence
-- Use **Git MCP** to "scout" existing repos (mapping via `knowledge/system-map.yaml`)
 - One feature = One dedicated session to prevent context pollution
 
 ## Product Knowledge
