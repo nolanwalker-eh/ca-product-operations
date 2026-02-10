@@ -5,6 +5,7 @@ products:
         url: "https://github.com/KeyPay/keypay-dev"
         stack: ".NET"
         purpose: "Payroll processing and management backend"
+        features: "Payroll processing, tax calculations, employee management"
 
   - name: "HR"
     repositories:
@@ -12,7 +13,9 @@ products:
         url: "https://github.com/Thinkei/employment-hero"
         stack: "Ruby-on-Rails"
         purpose: "Monolithic AIOP platform backend"
+        features: "Employee management, HR workflows, payroll integration"
       - name: "frontend-core"
         url: "https://github.com/Thinkei/frontend-core"
         stack: "TypeScript/React"
         purpose: "Monolithic AIOP frontend"
+        features: "User interface, dashboards, reporting"
