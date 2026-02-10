@@ -3,9 +3,11 @@ name: product-spec
 description: Interactive session for the creation of product specifications. Used to understand the idea or request, interview the Product Owner to gather more information, gather context, then draft requirements, and prepare for review.
 ---
 
-# 1. Create a Branch
+# 1. Create a Branch and Folder
 
 Create a new branch based on the Jira Key (e.g. `SEN2-688`) or a slugified version of the feature name if no Jira Key is provided (e.g. `payroll-integration`).
+
+Ask the user which product this is for ("payroll", "hr", "talent", or "ebenefits"), and create a new product spec file template in the relevant folder (e.g. `specs/payroll/SEN2-688.md` or `specs/payroll/payroll-integration.md`).
 
 # 2. Fetch Context
 
