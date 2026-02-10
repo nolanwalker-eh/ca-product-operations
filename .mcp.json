@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v1/mcp",
+      "description": "Official Atlassian MCP server for Jira, Confluence, and Compass (uses OAuth, no token needed)"
+    }
+  }
+}

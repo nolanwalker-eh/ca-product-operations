@@ -1,0 +1,18 @@
+products:
+  - name: "Payroll"
+    repositories:
+      - name: "keypay-dev"
+        url: "https://github.com/KeyPay/keypay-dev"
+        stack: ".NET"
+        purpose: "Payroll processing and management backend"
+
+  - name: "HR"
+    repositories:
+      - name: "employment-hero"
+        url: "https://github.com/Thinkei/employment-hero"
+        stack: "Ruby-on-Rails"
+        purpose: "Monolithic AIOP platform backend"
+      - name: "frontend-core"
+        url: "https://github.com/Thinkei/frontend-core"
+        stack: "TypeScript/React"
+        purpose: "Monolithic AIOP frontend"
