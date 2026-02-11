@@ -13,7 +13,6 @@ Create a new branch based on the Jira Key (e.g. `SEN2-688`) or a slugified versi
 2. Fetch any relevant Confluence pages using the Atlassian MCP based on the request.
 3. Scout relevant GitHub repositories in the `repositories/` folder to understand current implementations, contraints, and related documentation.
    - Allow the user to skip this step if they desire, but always recommend it as it is likely to yield important context that may not be documented elsewhere.
-   - Use the Serena MCP, if available, to search for relevant code snippets, documentation, or PRs across the repositories in the `repositories/` folder.
 
 If the user provides URLs, automatically use MCP tools to fetch context:
 
