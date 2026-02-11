@@ -42,20 +42,9 @@ I want managers to approve timesheets in bulk
 
 Claude asks clarifying questions, helps you think through edge cases, and drafts a complete spec.
 
-### `/product-review` - Get Feedback
-
-Reviews your spec from multiple perspectives:
-- End user experience
-- Technical feasibility
-- Business value
-
-Get actionable feedback before development starts.
-
 ## Best Practices
 
 **One feature = One session** - Start fresh for each feature to keep conversations focused using `/clear` to start a new session.
-
-**Iterate:** Use `/product-review` to refine, then update your spec.
 
 ---
 
