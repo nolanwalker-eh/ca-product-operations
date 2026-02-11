@@ -8,7 +8,6 @@
 
 ## Workflow Commands 
 1. `/product-spec`: Trigger the **Product Spec Skill** to interview the PO and draft requirements.
-2. `/product-review`: Trigger the **Review Skill** to coordinate persona-based critiques.
 
 ## Context Protocol
 - Use **Atlassian MCP** for retrieving data from Jira and Confluence
