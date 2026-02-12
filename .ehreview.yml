@@ -1,0 +1,13 @@
+AllCops:
+  TargetBranches: &target_branches
+    - main
+
+Review::RequireApprovals:
+  Enabled: false
+  Branches: *target_branches
+  PeerCount: 1
+
+Thinkei::ReviewCrossTeam:
+  Enabled: false
+  Required: false
+  Branches: *target_branches
