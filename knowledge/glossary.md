@@ -1,16 +1,21 @@
 ## Employment Hero Specific Terminology
 
-- **SmartMatch:** Employment Hero’s proprietary AI recruitment engine that proactively matches pre-vetted candidates to open roles, bypassing the traditional "post and pray" job board model.
-- **Hero AI:** The overarching brand for EH’s suite of AI agents, including the policy assistant, recruitment agents, and automated content generators.
+- **SmartMatch:** Employment Hero's proprietary AI recruitment engine that proactively matches pre-vetted candidates to open roles, bypassing the traditional "post and pray" job board model.
+- **Hero AI:** The overarching brand for EH's suite of AI agents, including the policy assistant, recruitment agents, and automated content generators.
 - **Employment Hero Work (The Superapp):** The employee-facing mobile application where staff manage their work life (leave, pay, benefits).
 - **InstaPay / Earned Wage Access (EWA):** A financial wellness feature that allows employees to withdraw a portion of their already earned salary before the official payday.
 - **Workplace / Shout-outs:** The social engagement feed within the platform used for company-wide announcements and peer-to-peer recognition.
-- **Global Teams:** Employment Hero’s **Employer of Record (EOR)** service, allowing companies to hire staff in countries where they do not have a legal entity.
-- **Humi:** The Canadian HRIS platform acquired by Employment Hero to facilitate its entry into the North American market.
+- **Global Teams / HeroForce:** Employment Hero's **Employer of Record (EOR)** service, allowing companies to hire staff in 160+ countries where they do not have a legal entity, managing international payroll, compliance, and benefits.
+- **Autopay:** A dual-sided automated payroll processing platform connecting businesses with payroll service providers. Includes customer-facing submission tools and a partner management hub (SAP) for processing pay runs.
+- **Payroll Services Hub (SAP):** The System Admin Portal interface where payroll service partners manage client portfolios, process pay cases, and coordinate tasks for managed payroll services.
+- **Pay Case:** An individual instance of a recurring pay run in Autopay, tracking status from submission through approval to finalization.
+- **Pay Schedule:** A recurring payroll frequency configuration (weekly, fortnightly, monthly, or ad-hoc) that automatically generates pay cases on a rolling basis.
+- **Humi:** Employment Hero's in-platform payroll solution for Canada, providing native Canadian payroll processing with CRA compliance and ROE management built directly into the HR platform. The first region to receive in-platform payroll (as opposed to KeyPay integration).
 - **Swag (Legacy):** The previous branding for the employee superapp (now primarily rebranded to "Work" or integrated into the EH brand).
 
 ## Payroll & Compliance Terms (Regional)
 
+- **KeyPay:** A white-label payroll engine integrated with Employment Hero for pay run creation, approval, and processing across multiple regions (AU, NZ, UK, SG, MY, CA). Powers both self-service Payroll and Autopay managed payroll workflows.
 - **Modern Awards (AU):** Legal documents that outline the minimum pay rates and conditions of employment for specific industries or occupations in Australia.
 - **STP / Single Touch Payroll (AU):** A government requirement where employers report employees' salaries, tax, and superannuation to the ATO each time they are paid.
 - **Holidays Act (NZ):** The complex legislation governing leave and holiday pay in New Zealand, notoriously difficult to calculate without automation.

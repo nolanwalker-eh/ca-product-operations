@@ -29,13 +29,13 @@ Repeat this for each repository used by your team.
 
 ## Commands
 
-### `/product-spec` - Create Your Spec
+### `/prodspec` - Create Your Spec
 
 Starts an interview to define your requirements.
 
 **Example:**
 ```
-/product-spec
+/prodspec
 
 I want managers to approve timesheets in bulk
 ```
