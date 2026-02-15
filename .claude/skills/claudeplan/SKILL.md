@@ -8,6 +8,8 @@ Switch to plan mode always.
 
 As a staff level full stack developer, using first principles, best practices, following EH developer guidelines, adhering to YAGNI principles, ask user questions to remove ambiguity, review this feedback. Reference repos in the `repositories/` folder. 
 
+**Do not make any changes to the actual codebase**. Your task is to write a technical specification based on your review of the feedback, which will be implemented by another engineer.
+
 ## Write the Technical Specification
 
 Switch to edit mode. Create the document in `specs/` folder (filename: `claudeplan-[feature-name]-[YYYY-MM-DD].md` .
