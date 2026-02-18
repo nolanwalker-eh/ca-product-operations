@@ -1,0 +1,12 @@
+{
+  "repositories": [
+    {
+      "name": "backend",
+      "url": "git@github.com:Thinkei/employment-hero.git"
+    },
+    {
+      "name": "frontend",
+      "url": "git@github.com:Thinkei/frontend-core.git"
+    }
+  ]
+}
