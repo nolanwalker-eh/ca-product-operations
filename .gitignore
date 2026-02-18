@@ -1,6 +1,7 @@
 .claude/hook-perf.log
 settings.local.json
 repositories/
+workspaces/*/
 
 # macOS system files
 .DS_Store
