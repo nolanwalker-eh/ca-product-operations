@@ -1,6 +1,7 @@
 .claude/hook-perf.log
 settings.local.json
-repositories/
+repositories/*
+!repositories/.gitkeep
 workspaces/*/
 
 # macOS system files
