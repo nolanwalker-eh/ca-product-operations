@@ -1,10 +1,6 @@
 .claude/hook-perf.log
 settings.local.json
-
-# Cloned repositories (created by /prod-setup)
 .repositories/
-
-# Feature workspace contents (created by /prod-new)
 workspaces/*/
 
 # macOS system files
