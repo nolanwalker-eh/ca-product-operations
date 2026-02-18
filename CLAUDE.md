@@ -11,7 +11,7 @@
 
 This is the **product team workspace** for Employment Hero.
 
-- `.repositories/` — Shared code repository clones (read-only, managed by `/prod-setup`)
+- `repositories/` — Shared code repository clones (read-only, managed by `/prod-setup`)
 - `workspaces/` — Feature workspaces (created by `/prod-new`, each with its own `specs/` folder)
 - `.claude/knowledge/` — Product knowledge files
 

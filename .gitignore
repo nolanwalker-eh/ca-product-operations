@@ -1,6 +1,6 @@
 .claude/hook-perf.log
 settings.local.json
-.repositories/
+repositories/
 workspaces/*/
 
 # macOS system files

@@ -24,7 +24,7 @@ That's it! Claude already knows about Employment Hero's products and terminology
 
 ### `/prod-setup` - Clone Repositories
 
-Clones the team's code repositories into a shared `.repositories/` folder. Claude reads these when generating specs to understand existing patterns and architecture.
+Clones the team's code repositories into a shared `repositories/` folder. Claude reads these when generating specs to understand existing patterns and architecture.
 
 Run this once, and again whenever you want to pull the latest code.
 
