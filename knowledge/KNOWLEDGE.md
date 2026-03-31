@@ -20,6 +20,7 @@ AI agents load this file first, then use family `_index.md` files to decide whic
 
 | Family | Folder | Description |
 |--------|--------|-------------|
+| AIEE | `aiee/` | AI Engineering Enablement — Claude Code plugin, PO workspace, knowledge store |
 | HR | `hr/` | Core HR, onboarding/offboarding, performance, engagement |
 | Payroll | `payroll/` | Self-service payroll, KeyPay integration, regional compliance |
 | Benefits | `benefits/` | Perks, EWA/InstaPay, EAP, marketplace |
