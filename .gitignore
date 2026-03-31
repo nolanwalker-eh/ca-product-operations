@@ -1,8 +1,6 @@
+# Claude Code local files
+.claude/settings.local.json
 .claude/hook-perf.log
-settings.local.json
-repositories/*
-!repositories/.gitkeep
-workspaces/*/
 
 # macOS system files
 .DS_Store
