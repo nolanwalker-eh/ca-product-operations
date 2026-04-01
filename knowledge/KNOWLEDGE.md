@@ -18,18 +18,39 @@ AI agents load this file first, then use family `_index.md` files to decide whic
 
 ## Product Families
 
-| Family | Folder | Description |
-|--------|--------|-------------|
-| AIEE | `aiee/` | AI Engineering Enablement — Claude Code plugin, PO workspace, knowledge store |
-| HR | `hr/` | Core HR, onboarding/offboarding, performance, engagement |
-| Payroll | `payroll/` | Self-service payroll, KeyPay integration, regional compliance |
-| Benefits | `benefits/` | Perks, EWA/InstaPay, EAP, marketplace |
-| Autopay | `autopay/` | Managed payroll platform, SAP partner hub, pay cases |
-| Global Teams | `global-teams/` | EOR services, international hiring, cross-border payroll |
-| Time & Attendance | `time-attendance/` | Timesheets, rostering, clock in/out, leave management |
-| Recruitment | `recruitment/` | ATS, SmartMatch, hiring portal, offer management |
-| Hero AI | `hero-ai/` | AI assistant, SmartMatch AI, content generation, AI onboarding |
-| Platform | `platform/` | Integrations, API, automation, multi-tenancy |
+| Family | Folder |
+|--------|--------|
+| Agentic Onboarding | `agentic-onboarding/` |
+| AIEE | `aiee/` |
+| Automations | `automations/` |
+| Benefits | `benefits/` |
+| CA Payroll | `ca-payroll/` |
+| CA Payroll MM | `ca-payroll-mm/` |
+| Core HR | `core-hr/` |
+| Data & AI — HR | `data-ai-hr/` |
+| Data & AI — Talent | `data-ai-talent/` |
+| Data Platform | `data-platform/` |
+| EOS Payroll | `eos-payroll/` |
+| EWA | `ewa/` |
+| Finance Ops | `finance-ops/` |
+| FTU | `ftu/` |
+| Global Payroll | `global-payroll/` |
+| Hero Force | `hero-force/` |
+| HeroClear | `heroclear/` |
+| HR Core Payroll | `hr-core-payroll/` |
+| IT Ops & Security — HR | `it-ops-and-security-hr/` |
+| IT Ops & Security — Payroll | `it-ops-and-security-payroll/` |
+| Onboarding | `onboarding/` |
+| Payroll Core | `payroll-core/` |
+| Payroll Optimisation | `payroll-optimisation/` |
+| Performance Management | `performance-management/` |
+| Permission Management | `permission-management/` |
+| Platform Experience — Mobile | `platform-experience-mobile/` |
+| Platform Experience — Web | `platform-experience-web/` |
+| Recruitment | `recruitment/` |
+| Talent Marketplace | `talent-marketplace/` |
+| Time & Attendance | `time-and-attendance/` |
+| UK Payroll | `uk-payroll/` |
 
 ## Example
 
