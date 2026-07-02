@@ -258,7 +258,7 @@ def due_date_html(due_str: str) -> str:
 
 def road_table_html(issues: list, col_widths: list) -> str:
     colgroup = "<colgroup>" + "".join(f'<col style="width: {pw}.0px;" />' for pw in col_widths) + "</colgroup>"
-    headers_row = ["RAG", "Key", "Title", "Status", "Team", "Quarter", "Target Date", "PO Update"]
+    headers_row = ["RAG", "Key", "Title", "Status", "Team", "Quarter", "Target Date", "Update"]
     header_row = "<tr>" + "".join(f"<th><p>{h}</p></th>" for h in headers_row) + "</tr>"
 
     body_rows = []
